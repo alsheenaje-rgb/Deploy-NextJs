@@ -12,7 +12,7 @@ export default function About() {
       <div className="relative mx-auto w-44 h-44 mb-6 rounded-full p-1 bg-gradient-to-tr from-purple-500 to-pink-500 shadow-lg">
         <img
           className="w-full h-full object-cover rounded-full border-4 border-white"
-          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4bNuvF-B9xFibZbx7oHxadLqwJ5iSZsaxnTBRzHqWmw&s=10"
+          src="https://cdn.mos.cms.futurecdn.net/H3NNfqPvugSQ9zi6cwjDrQ.jpg"
           alt="Alsheena Je"
         />
       </div>
